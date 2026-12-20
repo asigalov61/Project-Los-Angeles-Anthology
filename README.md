@@ -1,2 +1,7 @@
 # Project-Los-Angeles-Anthology
-Comprehnsive Project Los Angeles anthology
+## Comprehensive Project Los Angeles anthology (2020-2026)
+
+***
+
+### Project Los Angeles
+### Tegridy Code 2026
